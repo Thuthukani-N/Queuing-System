@@ -1,0 +1,18 @@
+# Ignore build artifacts
+*.exe
+*.out
+*.o
+*.obj
+
+# Ignore temporary files
+*.log
+*.tmp
+*.bak
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE-specific files
+.vscode/
+.idea/
